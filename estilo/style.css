@@ -1,27 +1,37 @@
 @charset 'UTF-8';
 
 * {
-    margin: 0px;
-    padding: 0px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+    height: 2470px;
+    background: url('/imagens/dentista-clean.png') no-repeat center center;
+    background-size: cover;
+
+}
+
+article {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 185px repeat(2, 1fr) 185px;
+    grid-template-rows: 215px repeat(4, 1fr) 215px;
 }
 
 #janela1 {
-    width: 100%;
-    height: 100vh;
-    background-image: url('/imagens/janela.png');
-    background-size: cover;
-    
+    grid-area: 2 / 2 / 3 / 4;
 }
 .conteudo-janela1{
     display: flex;
     height: 100%;
     justify-content: flex-start;
     align-items: center;
-    padding: 0px 0px 0px 130px;
 }
 .conteudo{
     width: 800px;
-    transform: translateY(-50px);
 }
 .conteudo img{
     margin-left: -10px;
@@ -52,27 +62,24 @@ h1 .destaque {
     border: none;
     border-radius: 10px;
     margin-top: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
 }
 
 .conteudo button:hover {
     background-color: white;
     color: #5e5d5d;
-    transition-duration: 0.3s;
 }
 
 #janela2{
-    height: 641px;
-    background-image: url('/imagens/janela2.png');
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-area: 4 / 2 / 5 / 4;
 }
 
 .conteudo-janela2 {
     display: flex;
-    padding: 30px 50px;
     justify-content: center;
-    gap: 30px;
+    gap: 10px;
 }
 
 .bloco img {
@@ -80,7 +87,7 @@ h1 .destaque {
 }
 
 .bloco{
-    width: 325px;
+    width: 100%;
     background-color: #737373;
     padding: 70px 50px;
     box-sizing: border-box;
@@ -92,13 +99,13 @@ h1 .destaque {
 .bloco h3{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: #a2bee4;
-    font-size: 27px;
+    font-size: 20px;
 }
 
 .bloco p{
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 800;
-    font-size: 20px;
+    font-size: 16px;
     line-height: 20px;
     margin-top: 10px;
     color: rgba(0, 0, 0, 0.656);
@@ -106,20 +113,20 @@ h1 .destaque {
 
 #janela3 {
     width: 100%;
-    height: 600px;
-    background-image: url('/imagens/janela3.png');
     background-size: cover;
 }
 
 #janela3{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    grid-area: 5 / 3 / 6 / 4;
 }
 
 #janela3 > .conteudo {
-    transform: translateX(400px);
-    width: 545px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    
 }
 
 #janela3 > .conteudo h1 {
@@ -134,3 +141,5 @@ h1 .destaque {
     font-size: 20px;
     font-weight: 500;
 }
+
+
