@@ -9,7 +9,7 @@
 main {
     width: 100%;
     height: 2470px;
-    background: url('/imagens/dentista-clean.png') no-repeat center center;
+    background: url('/imagens/dentista-clean.png') no-repeat center right;
     background-size: cover;
 
 }
@@ -19,6 +19,10 @@ article {
     display: grid;
     grid-template-columns: 185px repeat(2, 1fr) 185px;
     grid-template-rows: 215px repeat(4, 1fr) 215px;
+}
+
+#logo {
+    display: none;
 }
 
 #janela1 {
@@ -31,7 +35,7 @@ article {
     align-items: center;
 }
 .conteudo{
-    width: 800px;
+    width: 100%;
 }
 .conteudo img{
     margin-left: -10px;
@@ -80,6 +84,7 @@ h1 .destaque {
     display: flex;
     justify-content: center;
     gap: 10px;
+    width: 100%;
 }
 
 .bloco img {
@@ -88,8 +93,9 @@ h1 .destaque {
 
 .bloco{
     width: 100%;
+    height: 80%;
     background-color: #737373;
-    padding: 70px 50px;
+    padding: 20px 30px;
     box-sizing: border-box;
     border-radius: 20px;
     border: 1px solid #a2bee4;
